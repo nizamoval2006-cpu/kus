@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Реквизиты организации</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Реквизиты организации КУС МЗИО РБ по Кушнаренковскому району</h1>
+            <p class="subtitle">Выберите категорию для просмотра доступной информации</p>
+        </header>
+        
+        <div class="controls">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Поиск по реквизитам...">
+                <button onclick="searchInfo()">Найти</button>
+            </div>
+            <div class="action-buttons">
+                <button onclick="expandAll()" class="secondary-btn">Развернуть все</button>
+                <button onclick="collapseAll()" class="secondary-btn">Свернуть все</button>
+            </div>
+        </div>
+        
+        <main>
+            <div id="categoriesContainer" class="categories-container">
+                <p>Загрузка данных...</p>
+            </div>
+            
+            <div id="searchResults" class="search-results"></div>
+        </main>
+        
+        <footer>
+            <p>© Информационная система реквизитов | Данные из MySQL базы</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
