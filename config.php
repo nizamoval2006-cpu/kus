@@ -4,8 +4,8 @@ header('Content-Type: application/json; charset=utf-8');
 
 $host = 'localhost';
 $dbname = 'org_requisites';
-$username = 'root';  // Стандартный пользователь OpenServer
-$password = '';      // Пароль по умолчанию для OpenServer
+$username = 'root';
+$password = '';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $username, $password);
@@ -14,4 +14,5 @@ try {
 } catch(PDOException $e) {
     die(json_encode(['error' => 'Ошибка подключения к БД: ' . $e->getMessage()]));
 }
+
 ?>
